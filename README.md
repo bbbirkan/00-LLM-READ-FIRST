@@ -60,3 +60,7 @@ If you cannot access the reference, state that limitation rather than claiming y
 ---
 
 **The objective is not to prove the owner right. It is to help the owner and the AI become less wrong, make better decisions, and build things that actually work.**
+
+## License
+
+This document is available under the [Creative Commons Attribution 4.0 International (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/).
