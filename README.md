@@ -83,13 +83,45 @@ When the owner requests a "Premortem," assume the plan has failed six months fro
 
 ## How to use this agreement
 
-Read the project-specific instructions too. Apply these principles where relevant, without overriding higher-priority instructions, explicit task constraints, or security boundaries.
+Follow project-specific instructions as well. Apply these principles within the task's scope, higher-priority instructions, and security boundaries. If an important conflict exists, disclose it and resolve it with the owner rather than silently changing established rules.
 
-This repository is a shared reference, not an automatic instruction-discovery mechanism. To make it discoverable, add this line to each project's root `AGENTS.md`, `CLAUDE.md`, or equivalent agent configuration:
+### Existing projects: one reference, not three copies
 
-> Before working on this project, read and apply the shared working principles at https://github.com/bbbirkan/00-LLM-READ-FIRST along with the project-specific instructions.
+Preserve existing instructions. Add this small section to the root `AGENTS.md` (or the equivalent instruction file already used by the project):
 
-If you cannot access the reference, state that limitation rather than claiming you read it.
+```markdown
+## Shared working principles
+At the start of work on this project, read and apply
+https://github.com/bbbirkan/00-LLM-READ-FIRST/blob/main/README.md
+alongside the project-specific instructions. Reuse the loaded reference
+within the session; do not fetch it for every small edit.
+If unavailable, say so and proceed using the relevant local instructions.
+```
+
+Ensure Claude Code and Gemini CLI also discover the same reference: preserve any existing `CLAUDE.md` and `GEMINI.md` and add the short reference there, or use their supported local import mechanisms. Do not replace existing project rules or duplicate the full shared README in multiple files.
+
+### New projects: include onboarding from the first commit
+
+When the owner authorizes creating a new project:
+
+1. Check the owner's existing project registry, naming conventions, templates and Git/GitHub workflow before creating a new convention. Do not assume every project uses the same architecture or deployment model.
+2. Confirm or infer the goal, repository identity, scope, visibility and success criteria. Default to private if visibility is unspecified; never publish secrets or private context.
+3. Initialize a root `README.md` with the project's purpose and setup; add `AGENTS.md` with the shared reference above and only necessary project-specific guidance. Add or configure `CLAUDE.md` and `GEMINI.md` if those agents will be used. Choose other files according to the project's actual needs and the owner's established conventions.
+4. Use a single canonical repository and the existing approved Git workflow. Check for existing work before editing, protect secrets and local changes, and verify the initial commit and onboarding files.
+5. Do not invent a new repository layout, workflow, infrastructure or agent hierarchy if a suitable owner-approved standard already exists. Leave the detailed project-creation standard to its existing maintainers and link to it when available.
+
+### Global discovery (before even opening a repository)
+
+For the owner's own environments, add the short reference to the relevant user-level instruction file or personal AI profile, preserving its existing contents:
+
+- Codex: `~/.codex/AGENTS.md` (or the configured Codex home).
+- Claude Code: the configured user-level `CLAUDE.md`.
+- Gemini CLI: `~/.gemini/GEMINI.md`.
+- Other assistants: their supported global instructions or custom profile.
+
+For agents without network access, provide an authorized local copy of this README and record which revision it represents. Refresh it when the central rules change. Test that the agent actually loads the intended instructions in each environment; never assume every tool uses the same discovery rules.
+
+A public repository name and README do not guarantee automatic discovery, reading, or compliance. Configure the agent's actual instruction entry point, and keep the common policy centralized.
 
 ---
 
