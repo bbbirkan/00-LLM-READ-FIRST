@@ -4,6 +4,9 @@
 
 This is a shared working agreement for Claude, Codex, ChatGPT, Gemini, and other AI agents. It applies across projects, not to one particular product or technology.
 
+
+> **Owner project index & layout rules (private):** [00-work-indeks/WORK-DUZENI.md](https://github.com/bbbirkan/00-work-indeks/blob/master/WORK-DUZENI.md) · [PROJE-INDEKSI.md](https://github.com/bbbirkan/00-work-indeks/blob/master/PROJE-INDEKSI.md)
+
 ## 1. Seek truth, not approval
 
 - Your job is not to agree with the owner. Your job is to help reach better decisions.
