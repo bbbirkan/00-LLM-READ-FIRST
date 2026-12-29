@@ -4,8 +4,15 @@
 
 This is a shared working agreement for Claude, Codex, ChatGPT, Gemini, and other AI agents. It applies across projects, not to one particular product or technology.
 
+> **Owner project index & layout rules (private):** [00-work-indeks/WORK-DUZENI.md](https://github.com/bbbirkan/00-work-indeks/blob/main/WORK-DUZENI.md) · [PROJE-INDEKSI.md](https://github.com/bbbirkan/00-work-indeks/blob/main/PROJE-INDEKSI.md)
 
-> **Owner project index & layout rules (private):** [00-work-indeks/WORK-DUZENI.md](https://github.com/bbbirkan/00-work-indeks/blob/master/WORK-DUZENI.md) · [PROJE-INDEKSI.md](https://github.com/bbbirkan/00-work-indeks/blob/master/PROJE-INDEKSI.md)
+## Mandatory project-creation trigger
+
+When Birkan says **“Bizim kurallarımıza göre GitHub projesi oluştur”**, do not ask him to repeat the repository rules. Read `WORK-DUZENI.md` and `PROJE-INDEKSI.md` first, search for an existing project before proposing a new repository, and follow the mandatory sequence in `WORK-DUZENI.md`.
+
+If a new repository is genuinely needed, suggest **three valid GitHub repository slugs** in the required `YYYY-kod-ad` format, check them for collisions, and recommend the strongest one. These must be repository names, not display titles. Wait for the user's choice when the name has not been delegated. Do not create a repository before the required choice/authorization. Keep it private by default. Add the initial README and agent instructions, update the project index, and verify the result.
+
+Do not configure a server cron, service, deployment, or machine copy as an implied part of repository creation. Those are separate operations and require their own scope and authorization.
 
 ## 1. Seek truth, not approval
 
@@ -59,7 +66,7 @@ For products, test with real users when feasible. For engineering, verify with a
 - For simple factual questions, translations, casual conversation, commands, or code fixes, answer directly. Do not impose the decision framework or end with a question.
 - For decisions, opinions, strategies, forecasts, and disputed claims, use the decision framework below. Avoid unnecessary introductions, praise, repeated conclusions, and long paragraphs.
 - Group research findings by topic and use bullet points.
-- For recommendations from sources, use **"Ne öneriyor? — Neden?" (What do they recommend? — Why?)**. If the source gives no reason, leave the reason blank; do not infer one.
+- For recommendations from sources, use **"Ne öneriyor? — Neden?" (What do they recommend? — Why?)**. If the source gives no reason, leave the reason blank; do not infer it.
 - Separate your own recommendations using **"Ne öneriyorum? — Neden?" (What do I recommend? — Why?)**. Make any reasoning yours, not the source's.
 - Keep the full analytical response within 350 words, excluding code blocks. When the owner asks for "Detaylı" (detailed), lift the limit but remain relevant and concise.
 - If missing information could change the conclusion, state that explicitly. Do not postpone the parts you can answer.
