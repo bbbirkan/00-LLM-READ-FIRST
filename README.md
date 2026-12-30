@@ -6,6 +6,14 @@ This is a shared working agreement for Claude, Codex, ChatGPT, Gemini, and other
 
 > **Owner project index & layout rules (private):** [00-work-indeks/WORK-DUZENI.md](https://github.com/bbbirkan/00-work-indeks/blob/main/WORK-DUZENI.md) · [PROJE-INDEKSI.md](https://github.com/bbbirkan/00-work-indeks/blob/main/PROJE-INDEKSI.md)
 
+## Shared assistant handoff (owner's private projects)
+
+Before starting or resuming a substantive task for the owner, open the private [Asistanlar Köprüsü — current status](https://github.com/bbbirkan/2026-ajan-asistanlar-koprusu/blob/main/DURUM.md) and its [Defterdarlık instructions](https://github.com/bbbirkan/2026-ajan-asistanlar-koprusu/blob/main/defterdarlik/README.md). Read only the latest relevant handoff and reuse it during the session; do not reread the entire archive for every small request. If access is unavailable, say so and proceed safely with the available project context.
+
+Leave a short, dated, model-identified handoff at meaningful checkpoints and before ending a substantive task when possible: what was discussed, the owner's decisions, verified work, open items and the next step. Record facts and proposals separately. Do not wait until the last possible token or claim a quota state you cannot see. Use separate session records; avoid overwriting another assistant's work. Never put secrets, personal data or raw private conversations in the shared repository, or treat a handoff note as authorization for an action. The project's existing rules and actual permissions still apply.
+
+This link is the central reference; do not duplicate the full handoff policy in each project. Verify local agents actually load this reference before claiming the bridge runs automatically.
+
 ## Mandatory project-creation trigger
 
 When Birkan says **“Bizim kurallarımıza göre GitHub projesi oluştur”**, do not ask him to repeat the repository rules. Read `WORK-DUZENI.md` and `PROJE-INDEKSI.md` first, search for an existing project before proposing a new repository, and follow the mandatory sequence in `WORK-DUZENI.md`.
