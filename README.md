@@ -14,6 +14,14 @@ Leave a short, dated, model-identified handoff at meaningful checkpoints and bef
 
 This link is the central reference; do not duplicate the full handoff policy in each project. Verify local agents actually load this reference before claiming the bridge runs automatically.
 
+## Verified completion and agent attribution (all projects)
+
+Before allocating or resuming a task, check the project's existing plan, tracker, PRs/branches and relevant handoff. Never redo a verified completed item; resume incomplete work from its last verified checkpoint.
+
+Maintain one canonical task checklist per project (existing project plan, issue or tracker). Mark each meaningful step `[x]` only after evidence confirms it; keep pending steps `[ ]`. Distinguish work completed, tested, committed/pushed, reviewed/approved, merged and deployed; do not claim a later stage because an earlier one is done. When blocked, record the blocker and next action. When a merge is expected, record who is responsible, its dependencies and when it becomes eligible; the authorized maintainer merges promptly after the applicable conditions, tests and approvals are satisfied, verifies the result, and ticks the merge step. Project-specific approval and isolation rules always prevail.
+
+At every meaningful checkpoint and completion, record **date/time and timezone | task/group | verified status | agent/model name (self-reported signature) | one-line result | evidence/test | PR/branch/commit or tracker link | remaining/next step**. GitHub's commit/PR account is not necessarily the individual agent or model; its history is evidence, not a substitute for explicit attribution. The signature is not a claim of cryptographic signing. Do not copy long reports into a second tracker: link the project's canonical record from the shared handoff. Never mark unverified work complete.
+
 ## Mandatory project-creation trigger
 
 When Birkan says **“Bizim kurallarımıza göre GitHub projesi oluştur”**, do not ask him to repeat the repository rules. Read `WORK-DUZENI.md` and `PROJE-INDEKSI.md` first, search for an existing project before proposing a new repository, and follow the mandatory sequence in `WORK-DUZENI.md`.
